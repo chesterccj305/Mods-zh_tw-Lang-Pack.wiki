@@ -1,1 +1,5 @@
-Welcome to the Mods-zh_tw-Lang-Pack wiki!
+歡迎一起加入模組繁體中文化的行列
+
+如何繁體中文化？
+
+繁體中文化翻譯參考
