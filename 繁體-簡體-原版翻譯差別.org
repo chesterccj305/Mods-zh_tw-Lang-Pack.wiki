@@ -1,3 +1,115 @@
+** 方塊
+|英文|繁中|簡中|
+|Acacia Wood |相思木|金合欢木|
+|Birch Log|樺木原木|白桦木原木|
+|Dark Oak Wood|黑橡木|深色橡木|
+|Spruce Wood|杉木|云杉木|
+|End |終界|末地|
+|Ender |終界|末影|
+|Nether|地獄|下界|
+|Planks|木材|木板|
+|Slab|半磚|台阶|
+|Stairs|階梯|楼梯|
+|Terracotta|陶土|陶瓦|
+|Trapdoor|地板門|活板门|
+|Polished|拋光|磨制|
+|Stripped|剝皮|去皮|
+|Activator Rail|觸發鐵軌|激活铁轨|
+|Allium|紫紅球花|绒球葱|
+|Azure Bluet|雛草|茜草花|
+|Bamboo Sapling|竹荀|竹笋|
+|Beacon|烽火台|信标|
+|Block Of Coal|煤炭磚|煤炭块|
+|Block Of Diamond|鑽石磚|钻石块|
+|Block Of Emerald|綠寶石磚|绿宝石块|
+|Block Of Gold|金磚|金块|
+|Block Of Iron|鐵磚|铁块|
+|Block Of Quartz|石英磚|石英块|
+|Block Of Redstone|紅石磚|红石块|
+|Blue Orchid|藍色蝴蝶蘭|兰花|
+|Bookshelf|書櫃|书架|
+|Brain Coral|腦珊瑚|脑纹珊瑚|
+|Brain Coral Block|腦珊瑚方塊|脑纹珊瑚块|
+|Brain Coral Fan|扇狀腦珊瑚|脑纹珊瑚扇|
+|Bricks|紅磚|砖块|
+|Cauldron|鍋釜|炼药锅|
+|Chest|儲物箱|箱子|
+|Chipped Anvil|微損的鐵砧|开裂的铁砧|
+|Chiseled Quartz Block|浮雕石英磚|錾制石英块|
+|Chiseled Red Sandstone|浮雕紅砂岩|錾制红砂岩|
+|Chiseled Sandstone|浮雕砂岩|錾制砂岩|
+|Chorus Flower|歌萊花|紫颂花|
+|Chorus Plant|歌萊枝|紫颂植物|
+|Coal Ore|煤礦|煤矿石|
+|Coarse Dirt|粗泥|砂土|
+|Cobblestone|鵝卵石|圆石|
+|Command Block|指令方塊|命令方块|
+|Conduit|海靈核心|潮涌核心|
+|Coral Blocks|珊瑚方塊|珊瑚块|
+|Coral Fans|扇狀珊瑚|珊瑚扇|
+|Cut Red Sandstone|鑿製紅砂岩|切制红砂岩|
+|Cut Red Sandstone Slab|鑿製紅砂岩半磚|切制红砂岩台阶|
+|Cut Sandstone|鑿製砂岩|切制砂岩|
+|Cut Sandstone Slab|鑿製砂岩半磚|切制砂岩台阶|
+|Damaged Anvil|耗損的鐵砧|损坏的铁砧|
+|Dark Prismarine|暗海磷石|暗海晶石|
+|Dead Bush|枯灌木|枯萎的灌木|
+|Diamond Block|鑽石磚|钻石块|
+|Diamond Ore|鑽石礦|钻石矿石|
+|Dried Kelp Block|海帶乾塊|干海带块|
+|Emerald Ore|綠寶石礦|绿宝石矿石|
+|Glass Pane|玻璃片|玻璃板|
+|Glazed Terracotta|釉陶|带釉陶瓦|
+|Glowstone|螢光石|荧石|
+|Gold Block|金磚|金块|
+|Gold Ore|金礦|金矿石|
+|Grass Block|草地|草方块|
+|Gravel|礫石|沙砾|
+|Hay Bale|乾草捆|干草块|
+|Hay Block|乾草捆|干草块|
+|Horn Coral|角珊瑚|鹿角珊瑚|
+|Iron Block|鐵磚|铁块|
+|Lapis Lazuli Block|青金石磚|青金石块|
+|Lapis Lazuli Ore|青金石礦|青金石矿石|
+|Lever|控制桿|拉杆|
+|Lilac|紫丁香|丁香|
+|Lily Pad|荷葉|睡莲|
+|Loom|紡織機|织布机|
+|Monster Spawner|生怪磚|刷怪箱|
+|Moss Stone|青苔鵝卵石|苔石|
+|Mossy Cobblestone|青苔鵝卵石|苔石|
+|Mossy Stone Bricks|青苔石磚|苔石砖|
+|Mycelium|菌絲土|菌丝|
+|Nether Portal|地獄傳送門方塊|下界传送门方块|
+|Nether Quartz Ore|地獄石英礦|下界石英矿石|
+|Nether Wart|地獄疙瘩|地狱疣|
+|Netherrack|地獄石|地狱岩|
+|Note Block|音階盒|音符盒|
+|Oxeye Daisy|雛菊|滨菊|
+|Packed Ice|冰磚|浮冰|
+|Peony|牡丹花|牡丹|
+|Podzol|灰壤|灰化土|
+|Poppy|罌粟|虞美人|
+|Powered Rail|動力鐵軌|充能铁轨|
+|Prismarine|海磷石|海晶石|
+|Purpur Block|紫珀磚|紫珀块|
+|Purpur Pillar|紫珀柱|竖纹紫珀块|
+|Quartz Block|石英磚|石英块|
+|Quartz Pillar|石英柱|竖纹石英块|
+|Redstone Block|紅石磚|红石块|
+|Redstone Ore|紅石礦|红石矿石|
+|Scaffolding|鷹架|脚手架|
+|Sea Lantern|海燈籠|海晶灯|
+|Sea Pickle|海鞘|海泡菜|
+|Shulker Box|界伏盒|潜影盒|
+|Slightly Damaged Anvil|輕微耗損的鐵砧|轻微损坏的铁砧|
+|Slime Block|史萊姆方塊|粘液块|
+|Spawner|生怪磚|刷怪箱|
+|Sweet Berry Bush|甜莓灌木叢|甜浆果丛|
+|Tall Grass|芒草|高草丛|
+|Very Damaged Anvil|嚴重耗損的鐵砧|严重损坏的铁砧|
+
+
 ** 實體
 |英文|繁中|簡中|
 |Armor Stand|盔甲座|盔甲架|
