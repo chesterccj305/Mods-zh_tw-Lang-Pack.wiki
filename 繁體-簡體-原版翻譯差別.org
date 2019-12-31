@@ -1,0 +1,35 @@
+** 實體
+|英文|繁中|簡中|
+|Armor Stand|盔甲座|盔甲架|
+|Blaze|烈焰使者|烈焰人|
+|Creeper|苦力怕|爬行者|
+|Donkey|驢子|驴|
+|Drowned|沉屍|溺尸|
+|Elder Guardian|遠古深海守衛|远古守卫者|
+|Ender Crystal|終界水晶|末影水晶|
+|Ender Dragon|終界龍|末影龙|
+|Enderman|終界使者|末影人|
+|Endermite|終界蟎|末影螨|
+|Ghast|地獄幽靈|恶魂|
+|Guardian|深海守衛|守卫者|
+|Illager|窳民|灾厄村民|
+|Iron Golem|鐵魔像|铁傀儡|
+|Llama|駱馬|羊驼|
+|Magma Cube|岩漿立方怪|岩浆怪|
+|Mule|騾子|骡|
+|Ocelot|山貓|豹猫|
+|Panda|貓熊|熊猫|
+|Phantom|夜魅|幻翼|
+|Ravager|劫毀獸|劫掠兽|
+|Shulker|界伏蚌|潜影贝|
+|Silverfish|蠹魚|蠹虫|
+|Snow Golem|雪人|雪傀儡|
+|Stray|流髑|流浪者|
+|Trader Llama|行商駱馬|行商羊驼|
+|Wither|凋零怪|凋灵|
+|Wither Skeleton|凋零骷髏|凋灵骷髅|
+|Wither Skull|凋零怪之首|凋灵之首|
+|Zombie|殭屍|僵尸|
+|Zombie Horse|殭屍馬|僵尸马|
+|Zombie Pigman|殭屍豬人|僵尸猪人|
+|Zombie Villager|殭屍村民|僵尸村民|
