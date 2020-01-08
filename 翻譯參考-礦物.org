@@ -1,0 +1,35 @@
+純物質
+|Iron|鐵|
+|Cobalt|鈷|
+|Nickel|鎳|
+|Lead|鉛|
+|Copper|銅|
+|Silver|銀|
+|Gold|金|
+|Platinum|鉑|
+|Magnesium|鎂|
+|Aluminum|鋁|
+|Calcium|鈣|
+|Zinc|鋅|
+|Uranium|鈾|
+|Lithium|鋰|
+|Titanium|鈦|
+|Bismuth|鉍|
+
+合金
+|teel|鋼|
+|Ferrous|亞鐵|
+|Pig Iron|生鐵|
+|Brass|黃銅|
+|Bronze|青銅|
+|Constantan|康銅|
+|Cupronickel|白銅|
+|Electrum|琥珀金|
+|Invar|殷鋼|因瓦合金|
+|Wood's alloy|伍德合金|
+
+幻想金屬
+|Ardite|阿迪特|
+|Manyullyn|瑪玉靈|
+
+
