@@ -25,7 +25,7 @@
 |Constantan|康銅|
 |Cupronickel|白銅|
 |Electrum|琥珀金|
-|Invar|殷鋼|因瓦合金|
+|Invar|殷鋼|
 |Wood's alloy|伍德合金|
 
 幻想金屬
