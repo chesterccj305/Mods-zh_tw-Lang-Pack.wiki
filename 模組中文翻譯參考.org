@@ -5,7 +5,7 @@
 |AppleSkin|蘋果皮|
 |Applied Energistics 2|應用能源2|
 |Aquaculture 2|水產養殖2|
-|Astral Sorcery\星輝魔法|
+|Astral Sorcery|星輝魔法|
 |AtomicStryker's Infernal Mobs|菁英魔物|
 |Baubles|飾品欄|
 |Better Foliage|更好的葉子|
