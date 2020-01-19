@@ -1,5 +1,5 @@
 |AbyssalCraft|深淵國度|
-|Actually Additions｜實用拓展|
+|Actually Additions|實用拓展|
 |Advanced Hook Launchers|高級鉤爪發射器|
 |Apotheosis|神化|
 |AppleSkin|蘋果皮|
