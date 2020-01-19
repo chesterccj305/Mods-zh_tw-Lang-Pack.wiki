@@ -1,107 +1,107 @@
-｜AbyssalCraft｜深淵國度｜
-｜Actually Additions｜實用拓展｜
-｜Advanced Hook Launchers｜高級鉤爪發射器｜
-｜Apotheosis｜神化｜
-｜AppleSkin｜蘋果皮｜
-Applied Energistics 2｜應用能源2｜
-Aquaculture 2	水產養殖2
-Astral Sorcery	星輝魔法
-AtomicStryker's Infernal Mobs	菁英魔物
-Baubles	飾品欄
-Better Foliage	更好的葉子
-BiblioCraft	收藏家
-Biomes O' Plenty	超多生物群系
-Blood Magic	血魔法
-Bloodmoon	血月
-Bonsai Trees	盆栽樹
-Botania	植物魔法
-Building Gadgets	建築小幫手
-Carry On	搬箱
-Ceramics	陶瓷器
-Chest Transporter	搬箱器
-Chisel	鑿子
-Comforts	舒適用品
-Compact Machines	壓縮空間
-Cooking for Blockheads	傻瓜烹飪
-Corail Tombstone	墓碑
-Cosmetic Armor Reworked	時裝系統
-Cyclic	循環
-Decocraft	裝飾工藝
-Defiled Lands	汙染之地
-Doomlike Dungeons	末日地城
-Draconic Evolution	龍進化
-Dynamic Trees	動態樹
-Enchantment Descriptions	附魔說明
-Ender IO	終界接口
-Environmental Tech	環境科技
-Exchangers	方塊交換器
-Extra Utilities	更多實用物品
-Extreme Reactors	極限反應爐
-Fast Leaf Decay	樹葉快速腐爛
-Flat Colored Blocks	更多顏色方塊
-Flux Networks	能量網路
-Forestry	林業
-Galacticraft	星系
-Hunting Dimension	狩獵維度
-Hwyla	實用訊息顯示
-Ice and Fire: Dragons in a whole new light!	冰與火:龍
-Immersive Engineering	沉浸工程
-Industrial Craft	工業工藝
-Industrial Foregoing	工業先鋒
-Integrated Dynamics	集成動力
-Inventory Tweaks	自動整理
-Iron Backpacks	鐵背包
-Iron Chests	鐵箱子
-JourneyMap	旅行地圖
-Just Enough Items (JEI)	JEI物品管理器
-KleeSlabs	好的破壞半磚
-MalisisDoors	更多有趣的門
-Mekanism	機械主義
-Mob Grinding Utils	生怪塔實用設備
-Mod Name Tooltip	模組名稱顯示
-MrCrayfish's Furniture Mod	家俱
-Mystical Agriculture	神秘農業
-Natura	自然
-Nature's Compass	生態系羅盤
-Neat	血量顯示
-NetherEx	地獄擴展
-NuclearCraft	核工藝
-OpenBlocks Elevator	電梯
-OpenComputers	開放式電腦
-Ore Excavation	連鎖挖礦
-Pam's HarvestCraft	潘的豐收
-Portal Gun	傳送槍
-ProjectE	等價交換
-Quality Tools	優質工具
-Quark	夸克
-Random Things	隨意作品
-Ranged Pumps	遠程泵
-Recurrent Complex	自然建築生成
-Refined Storage	精緻儲存
-Reliquary v1.3	聖遺物
-RFTools	RF工具
-Roguelike Dungeons	冒險地城
-Ruins (Structure Spawning System)	遺跡
-Rustic	鄉村
-Scaling Health	擴增生命
-Serene Seasons	寧靜的季節
-Simple Storage Network	簡單儲存網
-Spartan Shields	斯巴達之盾
-Steve's Carts Reborn	史蒂夫礦車
-Storage Drawers	抽屜
-Thaumcraft	神秘時代
-The Aether	天境
-The Betweenlands	交錯次元
-The Lost Cities	失落的城市
-The One Probe	探測器
-The Twilight Forest	暮光森林
-Thermal Foundation	熱力基礎
-Tinkers Construct	匠魂
-Torchmaster	火把大師
-Traverse: Legacy Continued	遍歷
-Tumbleweed	風滾草
-Underground Biomes	地下生物群落
-ViesCraft - Airships!	飛艇
-Waystones	傳送石碑
-XL Food Mod	超多食物
-XNet	物流網
+|AbyssalCraft|深淵國度|
+|Actually Additions｜實用拓展|
+|Advanced Hook Launchers|高級鉤爪發射器|
+|Apotheosis|神化|
+|AppleSkin|蘋果皮|
+|Applied Energistics 2|應用能源2|
+|Aquaculture 2|水產養殖2|
+|Astral Sorcery\星輝魔法|
+|AtomicStryker's Infernal Mobs|菁英魔物|
+|Baubles|飾品欄|
+|Better Foliage|更好的葉子|
+|BiblioCraft|收藏家|
+|Biomes O' Plenty|超多生物群系|
+|Blood Magic|血魔法|
+|Bloodmoon|血月|
+|Bonsai Trees|盆栽樹|
+|Botania|植物魔法|
+|Building Gadgets|建築小幫手|
+|Carry On|搬箱|
+|Ceramics|陶瓷器|
+|Chest Transporter|搬箱器|
+|Chisel|鑿子|
+|Comforts|舒適用品|
+|Compact Machines|壓縮空間|
+|Cooking for Blockheads|傻瓜烹飪|
+|Corail Tombstone|墓碑|
+|Cosmetic Armor Reworked|時裝系統|
+|Cyclic|循環|
+|Decocraft|裝飾工藝|
+|Defiled Lands|汙染之地|
+|Doomlike Dungeons|末日地城|
+|Draconic Evolution|龍進化|
+|Dynamic Trees|動態樹|
+|Enchantment Descriptions|附魔說明|
+|Ender IO|終界接口|
+|Environmental Tech|環境科技|
+|Exchangers|方塊交換器|
+|Extra Utilities|更多實用物品|
+|Extreme Reactors|極限反應爐|
+|Fast Leaf Decay|樹葉快速腐爛|
+|Flat Colored Blocks|更多顏色方塊|
+|Flux Networks|能量網路|
+|Forestry|林業|
+|Galacticraft|星系|
+|Hunting Dimension|狩獵維度|
+|Hwyla|實用訊息顯示|
+|Ice and Fire: Dragons in a whole new light!|冰與火:龍|
+|Immersive Engineering|沉浸工程|
+|Industrial Craft|工業工藝|
+|Industrial Foregoing|工業先鋒|
+|Integrated Dynamics|集成動力|
+|Inventory Tweaks|自動整理|
+|Iron Backpacks|鐵背包|
+|Iron Chests|鐵箱子|
+|JourneyMap|旅行地圖|
+|Just Enough Items (JEI)|JEI物品管理器|
+|KleeSlabs|好的破壞半磚|
+|MalisisDoors|更多有趣的門|
+|Mekanism|機械主義|
+|Mob Grinding Utils|生怪塔實用設備|
+|Mod Name Tooltip|模組名稱顯示|
+|MrCrayfish's Furniture Mod|家俱|
+|Mystical Agriculture|神秘農業|
+|Natura|自然|
+|Nature's Compass|生態系羅盤|
+|Neat|血量顯示|
+|NetherEx|地獄擴展|
+|NuclearCraft|核工藝|
+|OpenBlocks Elevator|電梯|
+|OpenComputers|開放式電腦|
+|Ore Excavation|連鎖挖礦|
+|Pam's HarvestCraft|潘的豐收|
+|Portal Gun|傳送槍|
+|ProjectE|等價交換|
+|Quality Tools|優質工具|
+|Quark|夸克|
+|Random Things|隨意作品|
+|Ranged Pumps|遠程泵|
+|Recurrent Complex|自然建築生成|
+|Refined Storage|精緻儲存|
+|Reliquary|聖遺物|
+|RFTools|RF工具|
+|Roguelike Dungeons|冒險地城|
+|Ruins (Structure Spawning System)|遺跡|
+|Rustic|鄉村|
+|Scaling Health|擴增生命|
+|Serene Seasons|寧靜的季節|
+|Simple Storage Network|簡單儲存網|
+|Spartan Shields|斯巴達之盾|
+|Steve's Carts Reborn|史蒂夫礦車|
+|Storage Drawers|抽屜|
+|Thaumcraft|秘術時代|
+|The Aether|天境|
+|The Betweenlands|交錯次元|
+|The Lost Cities|失落的城市|
+|The One Probe|探測器|
+|The Twilight Forest|暮光森林|
+|Thermal Foundation|熱力基礎|
+|Tinkers Construct|匠魂|
+|Torchmaster|火把大師|
+|Traverse: Legacy Continued|遍歷|
+|Tumbleweed|風滾草|
+|Underground Biomes|地下生物群落|
+|ViesCraft - Airships!|飛艇|
+|Waystones|傳送石碑|
+|XL Food Mod|超多食物|
+|XNet|物流網|
