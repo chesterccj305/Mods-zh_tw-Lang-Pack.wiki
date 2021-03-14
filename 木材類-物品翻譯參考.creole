@@ -39,10 +39,12 @@ Biomes O' Plenty 超多生態域
 
 Oh The Biomes You'll Go(BYG) 你將去的生態域
 |baobab|猴麵包木|
-|cherry|櫻花木|
+|cherry|桃花木|
 |cika|奇卡木|
+|cypress|柏木|
 |blue_enchanted|藍色魔幻木|
-holly冬青木
+|ebony|烏木|
+|holly|冬青木|
 |jacaranda|藍花楹木|
 |goldenbirch|金色樺樹木|
 |maple|楓木|
@@ -52,3 +54,4 @@ holly冬青木
 |skyris|天靈木|
 |willow|柳木|
 |zelkova|櫸木|
+|aspen|白楊木|
